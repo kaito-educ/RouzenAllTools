@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="[YOUR-BANNER-IMAGE-URL](https://files.catbox.moe/qwtejb.jpg)" alt="Rouzen All In One Tools" width="100%">
+  <img src="https://files.catbox.moe/qwtejb.jpg" alt="Rouzen All In One Tools" width="100%">
 </p>
 
 <p align="center">
