@@ -27,6 +27,7 @@
 | --- | --- |
 | Rouzen Payment | Free |
 | Free Bot Rent | Free |
+| Tiktok HD UPLOAD | Free |
 | WhatsApp Reaction | Paid |
 | Alight Motion Premium | Paid |
 
