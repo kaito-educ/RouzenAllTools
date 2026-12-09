@@ -3,9 +3,8 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-1.0.0-0075ca?style=flat-square" alt="version">
-  <img src="https://img.shields.io/badge/license-MIT-4c1?style=flat-square" alt="license">
-  <img src="https://img.shields.io/badge/HTML-CSS-JS-e44d26?style=flat-square" alt="stack">
+  ![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)
+  ![License](https://img.shields.io/badge/license-MIT-green.svg)
   <img src="https://img.shields.io/badge/made%20by-ROUZEN-ffe600?style=flat-square&labelColor=141414" alt="made by">
 </p>
 
